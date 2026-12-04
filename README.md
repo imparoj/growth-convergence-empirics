@@ -10,6 +10,7 @@
   <a href="#data"><img alt="Data: PWT 10.0 + WDI" src="https://img.shields.io/badge/data-PWT%2010.0%20%C2%B7%20WDI-2E8B57?style=flat-square"></a>
   <a href="#reproducibility"><img alt="Reproducible" src="https://img.shields.io/badge/reproducible-one%20command-0969DA?style=flat-square"></a>
   <a href="notebooks/"><img alt="Notebooks" src="https://img.shields.io/badge/notebooks-3-F37626?style=flat-square&logo=jupyter&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square"></a>
   <a href="CITATION.cff"><img alt="Cite" src="https://img.shields.io/badge/cite-CITATION.cff-8250DF?style=flat-square"></a>
 </p>
 
@@ -235,6 +236,10 @@ If you use this code or its results, please cite it. GitHub's **Cite this reposi
 ```
 
 Please also cite the data: Feenstra, Inklaar & Timmer (2015), "The Next Generation of the Penn World Table", *American Economic Review* 105(10), and the World Bank's World Development Indicators.
+
+## License
+
+Code is released under the [MIT License](LICENSE). The data belong to their providers: see the Penn World Table and World Bank terms of use.
 
 <details>
 <summary><b>References</b></summary>
