@@ -1,0 +1,6 @@
+parameter,method,estimate,benchmark,source,diff
+beta (ln y0),"absolute, non-oil 1960-85",0.02262994773602984,0.094,MRW 1992 Table III,-0.07137005226397017
+beta (ln y0),"conditional Solow, 1960-85",-0.1814675539482895,-0.141,MRW 1992 Table IV,-0.04046755394828952
+beta (ln y0),"conditional + human capital, 1960-85",-0.39123354337930466,-0.289,MRW 1992 Table V,-0.10223354337930468
+lambda,"conditional + human capital, 1960-85",0.019852822859503214,0.0137,MRW 1992 Table V,0.006152822859503214
+lambda,"conditional + human capital, 1990-2019",0.024524716843325804,0.02,Barro & Sala-i-Martin 'iron law',0.004524716843325803

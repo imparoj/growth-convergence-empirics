@@ -1,0 +1,10 @@
+variable,definition,source
+y / ln_y,"PWT rgdpo / pop; output-side real GDP per capita, PPP, 2017 US$",PWT 10.0
+ln_yna,ln(rgdpna / pop): national-accounts real GDP per capita (growth-rate consistent),PWT 10.0
+ln_sk,ln(csh_i): log investment share of GDP,PWT 10.0
+"n, ln_ngd",log population growth; ln(n + 0.05) following MRW (g+delta=0.05),PWT 10.0
+"hc, ln_hc",Human capital index (years of schooling & returns),PWT 10.0 (Barro-Lee/Cohen-Leker based)
+"k_y, ln_k_pw",Capital stock (rnna) over GDP; per-capita capital,PWT 10.0
+labsh,Labour share of GDP,PWT 10.0
+"growth, growth_na",Average annual log growth of y over the 5-year window,derived
+wdi_*,"Secondary enrolment, trade, inflation, life expectancy, gov consumption (window avg)",World Bank WDI

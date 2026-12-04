@@ -1,0 +1,27 @@
+{
+  "retrieved": "2026-12-04",
+  "sources": {
+    "pwt": {
+      "file": "pwt100.xlsx",
+      "url": "https://www.rug.nl/ggdc/docs/pwt100.xlsx",
+      "sha256": "1a13ca27ada7bcab29c15430b3fe7f4d6c3cf0d2ee3eef3aed31d0fc0a2085d3",
+      "bytes": 6561820
+    },
+    "wdi": {
+      "file": "wdi_indicators.csv",
+      "url": "https://api.worldbank.org/v2",
+      "indicators": {
+        "NY.GDP.PCAP.PP.KD": "wdi_gdppc_ppp",
+        "NE.GDI.FTOT.ZS": "wdi_gfcf_gdp",
+        "SP.POP.GROW": "wdi_popgrowth",
+        "SE.SEC.ENRR": "wdi_sec_enrol",
+        "NE.TRD.GNFS.ZS": "wdi_trade_gdp",
+        "FP.CPI.TOTL.ZG": "wdi_inflation",
+        "SP.DYN.LE00.IN": "wdi_life_exp",
+        "NE.CON.GOVT.ZS": "wdi_gov_cons"
+      },
+      "sha256": "eabf82ec26430730cd0e11097bec3900d9070e56b2aab15bf3f93c67a118cdee",
+      "bytes": 1661691
+    }
+  }
+}

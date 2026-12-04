@@ -1,0 +1,2 @@
+parameter,method,estimate,benchmark,source,diff
+lambda,Pooled OLS 5-yr panel,0.008321185046484486,0.02,~2%/yr cross-section consensus (Barro & Sala-i-Martin),-0.011678814953515514

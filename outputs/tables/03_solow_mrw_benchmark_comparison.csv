@@ -1,0 +1,5 @@
+parameter,method,estimate,benchmark,source,diff
+coef ln(s_k),"Solow unrestricted, non-oil",0.8890719941473195,1.42,MRW 1992 Table I,-0.5309280058526804
+coef ln(n+g+d),"Solow unrestricted, non-oil",-3.3503364160886338,-1.97,MRW 1992 Table I,-1.3803364160886338
+R2,"Solow unrestricted, non-oil",0.5432492881043803,0.59,MRW 1992 Table I,-0.046750711895619634
+alpha,"Solow restricted, non-oil",0.5303221340927491,0.6,MRW 1992 Table I,-0.06967786590725089
