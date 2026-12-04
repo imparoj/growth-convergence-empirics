@@ -1,0 +1,11 @@
+estimator,scenario,lambda_true,AR2_reject,AR2_reject_naive
+Difference GMM,baseline,0.01,0.0,0.0
+System GMM,baseline,0.01,0.0,0.0
+Difference GMM,baseline,0.02,0.0,0.0
+System GMM,baseline,0.02,0.0,0.0
+Difference GMM,baseline,0.04,0.0,0.0
+System GMM,baseline,0.04,0.0,0.0
+Difference GMM,serial,0.02,0.75,0.75
+System GMM,serial,0.02,0.75,0.75
+Difference GMM,transit,0.02,0.25,0.25
+System GMM,transit,0.02,0.25,0.25

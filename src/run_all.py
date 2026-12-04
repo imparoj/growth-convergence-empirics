@@ -3,6 +3,7 @@
     uv run python src/run_all.py            # fetch (cached) -> build panel -> all analyses
     uv run python src/run_all.py --refetch  # force re-download of the open data
     uv run python src/run_all.py 04 06      # only selected analyses (data steps still run if missing)
+    uv run python src/run_all.py 11         # opt-in scripts (OPT_IN) run only when named; 11 takes ~1h+
 """
 import json
 import subprocess
@@ -17,6 +18,7 @@ from utils import FIGS, MANIFEST, OUT, PANEL, ROOT, TABLES
 SRC = Path(__file__).resolve().parent
 DATA_STEPS = ["00_fetch_data.py", "01_build_panel.py"]
 SCRIPTS = sorted(p for p in SRC.glob("[0-9][0-9]_*.py") if p.name not in DATA_STEPS)
+OPT_IN = {"11_bootstrap_coverage.py"}   # slow Monte Carlo of interval coverage: run only when named
 LOGS = OUT / "logs"
 
 KEY_TABLES = [   # (csv, heading, note)
@@ -28,6 +30,8 @@ KEY_TABLES = [   # (csv, heading, note)
     ("10_bias_corrected_panel", "Bias-corrected dynamic panel", "λ with 90% intervals; mc_bias_* = median simulated bias in λ at a true λ of 2% (09)."),
     ("10_shock_persistence", "Persistence of growth shocks", "AR(1) coefficient of 5-year growth shocks, estimated jointly with ρ."),
     ("09_monte_carlo_lambda_bias", "Monte Carlo: bias in λ (pp/yr)", "Median λ̂ − λ over 200 simulated panels shaped like the data; see 09_monte_carlo.py for the cells."),
+    ("11_coverage_summary", "Monte Carlo: coverage of the 90% intervals (%)", "Share of simulated panels whose 90% interval contains the true ρ (11_bootstrap_coverage.py; Monte Carlo SE ≈ 3pp at 100 draws)."),
+    ("11_ar2_rejection", "Monte Carlo: AR(2) test rejection rate at 5%", "Size in the iid cells, power in 'serial'; Arellano-Bond corrected vs naive variance."),
     ("07_ergodic", "Distribution dynamics", "Relative-income bins: 1960, 2019 and the ergodic limit of the 10-year Markov chain."),
     ("08_bace", "BACE: robust growth determinants", "Posterior inclusion probabilities; prior = 0.5."),
 ]
@@ -88,7 +92,9 @@ def main():
     if not all(ok for ok, _ in status.values()):
         print("data step failed - see outputs/logs"); sys.exit(1)
     wanted = [a for a in args if not a.startswith("--")]
-    for s in [s for s in SCRIPTS if not wanted or any(s.name.startswith(w) for w in wanted)]:
+    todo = [s for s in SCRIPTS if any(s.name.startswith(w) for w in wanted)] if wanted else \
+        [s for s in SCRIPTS if s.name not in OPT_IN]
+    for s in todo:
         print(f"running {s.name:28s}", end=" ", flush=True)
         status[s.stem] = run(s)
         print(f"{'OK' if status[s.stem][0] else 'FAILED'}  ({status[s.stem][1]:.1f}s)")
