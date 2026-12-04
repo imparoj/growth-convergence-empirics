@@ -1,0 +1,6 @@
+scenario,lambda_true,phi_true,mean_phi,phi_coverage,share_interval_excludes_0
+baseline,0.01,0.0,0.003367991136145417,0.75,0.25
+baseline,0.02,0.0,0.023431936106907882,0.75,0.25
+baseline,0.04,0.0,-0.0034003175646253637,1.0,0.0
+serial,0.02,0.3,0.32060442249214305,1.0,1.0
+transit,0.02,0.0,0.003071952295564305,0.75,0.0

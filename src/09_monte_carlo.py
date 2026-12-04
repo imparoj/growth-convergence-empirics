@@ -112,7 +112,7 @@ def run_one(args) -> list[dict]:
                       "ln_y0": P.y0.ravel(), "ln_y1": P.y1.ravel(),
                       **{x: P.X[:, :, j].ravel() for j, x in enumerate(XVARS)}})
     for name, system in [("Difference GMM", False), ("System GMM", True)]:
-        r = dp.gmm(dp.build_gmm(g, system), ["ln_y0"] + XVARS)
+        r = dp.gmm(dp.build_gmm(g, system), ["ln_y0"] + XVARS, inference=False)
         out.append({"estimator": name, "rho": float(r["coef"]["ln_y0"])})
     for o in out:
         o.update(scenario=scen, lambda_true=lam_true, seed=seed)

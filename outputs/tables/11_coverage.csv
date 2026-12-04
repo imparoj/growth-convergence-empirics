@@ -1,0 +1,66 @@
+estimator,interval,scenario,lambda_true,coverage,miss_lambda_too_low,miss_lambda_too_high,median_lambda_width,reps,mc_se
+Pooled OLS,country bootstrap,baseline,0.01,0.0,1.0,0.0,0.002521987477237249,4,0.0
+Within FE,country bootstrap,baseline,0.01,0.0,0.0,1.0,0.01640397359816243,4,0.0
+FE + analytic HK correction,country bootstrap,baseline,0.01,0.0,0.0,1.0,0.014653970395872868,4,0.0
+Half-panel jackknife,country bootstrap,baseline,0.01,0.5,0.0,0.5,0.019322501639509312,4,0.25
+Simulation bias-corrected FE,country bootstrap,baseline,0.01,0.75,0.0,0.25,0.024933761377810774,4,0.21650635094610965
+"Sim. BC-FE, AR(1) shocks",country bootstrap,baseline,0.01,0.75,0.0,0.25,0.026904590268127533,4,0.21650635094610965
+Transformed ML,country bootstrap,baseline,0.01,0.75,0.0,0.25,0.03264882163753309,4,0.21650635094610965
+Difference GMM,one-step robust SE,baseline,0.01,1.0,0.0,0.0,0.1324192397807265,4,0.0
+Difference GMM,"two-step, naive SE",baseline,0.01,1.0,0.0,0.0,0.12466319757435886,4,0.0
+Difference GMM,"two-step, Windmeijer SE",baseline,0.01,1.0,0.0,0.0,0.14836228973715437,4,0.0
+System GMM,one-step robust SE,baseline,0.01,0.75,0.0,0.25,0.026276568167658092,4,0.21650635094610965
+System GMM,"two-step, naive SE",baseline,0.01,0.75,0.0,0.25,0.022998500872281717,4,0.21650635094610965
+System GMM,"two-step, Windmeijer SE",baseline,0.01,0.75,0.0,0.25,0.026635055929866508,4,0.21650635094610965
+Pooled OLS,country bootstrap,baseline,0.02,0.0,1.0,0.0,0.004138107171494058,4,0.0
+Within FE,country bootstrap,baseline,0.02,0.0,0.0,1.0,0.02108478621783958,4,0.0
+FE + analytic HK correction,country bootstrap,baseline,0.02,0.0,0.0,1.0,0.018772875045113133,4,0.0
+Half-panel jackknife,country bootstrap,baseline,0.02,0.5,0.0,0.5,0.025274548656466944,4,0.25
+Simulation bias-corrected FE,country bootstrap,baseline,0.02,0.5,0.0,0.5,0.02306732626538436,4,0.25
+"Sim. BC-FE, AR(1) shocks",country bootstrap,baseline,0.02,0.5,0.0,0.5,0.030441967517397153,4,0.25
+Transformed ML,country bootstrap,baseline,0.02,0.5,0.0,0.5,0.02671795409966258,4,0.25
+Difference GMM,one-step robust SE,baseline,0.02,1.0,0.0,0.0,0.09441523100416738,4,0.0
+Difference GMM,"two-step, naive SE",baseline,0.02,1.0,0.0,0.0,0.09038746719728089,4,0.0
+Difference GMM,"two-step, Windmeijer SE",baseline,0.02,1.0,0.0,0.0,0.10657669402628846,4,0.0
+System GMM,one-step robust SE,baseline,0.02,0.75,0.0,0.25,0.0353797480985021,4,0.21650635094610965
+System GMM,"two-step, naive SE",baseline,0.02,0.75,0.25,0.0,0.029255816129095797,4,0.21650635094610965
+System GMM,"two-step, Windmeijer SE",baseline,0.02,0.75,0.25,0.0,0.03125386925268657,4,0.21650635094610965
+Pooled OLS,country bootstrap,baseline,0.04,0.0,1.0,0.0,0.004654219447327004,4,0.0
+Within FE,country bootstrap,baseline,0.04,0.0,0.0,1.0,0.01753466904285137,4,0.0
+FE + analytic HK correction,country bootstrap,baseline,0.04,1.0,0.0,0.0,0.015546751179364684,4,0.0
+Half-panel jackknife,country bootstrap,baseline,0.04,0.75,0.25,0.0,0.02618574117969651,4,0.21650635094610965
+Simulation bias-corrected FE,country bootstrap,baseline,0.04,1.0,0.0,0.0,0.02781802563516579,4,0.0
+"Sim. BC-FE, AR(1) shocks",country bootstrap,baseline,0.04,1.0,0.0,0.0,0.03163859422779072,4,0.0
+Transformed ML,country bootstrap,baseline,0.04,1.0,0.0,0.0,0.04553897245851386,4,0.0
+Difference GMM,one-step robust SE,baseline,0.04,1.0,0.0,0.0,0.066220100066687,4,0.0
+Difference GMM,"two-step, naive SE",baseline,0.04,1.0,0.0,0.0,0.06586846096791663,4,0.0
+Difference GMM,"two-step, Windmeijer SE",baseline,0.04,1.0,0.0,0.0,0.06631262014875747,4,0.0
+System GMM,one-step robust SE,baseline,0.04,1.0,0.0,0.0,0.04099965281418426,4,0.0
+System GMM,"two-step, naive SE",baseline,0.04,1.0,0.0,0.0,0.037711239205051074,4,0.0
+System GMM,"two-step, Windmeijer SE",baseline,0.04,1.0,0.0,0.0,0.039845980273774714,4,0.0
+Pooled OLS,country bootstrap,serial,0.02,0.0,1.0,0.0,0.003473264416940519,4,0.0
+Within FE,country bootstrap,serial,0.02,0.0,0.0,1.0,0.013311344182557007,4,0.0
+FE + analytic HK correction,country bootstrap,serial,0.02,0.0,1.0,0.0,0.0120362357817025,4,0.0
+Half-panel jackknife,country bootstrap,serial,0.02,1.0,0.0,0.0,0.01950580535913584,4,0.0
+Simulation bias-corrected FE,country bootstrap,serial,0.02,0.5,0.5,0.0,0.022340448127570366,4,0.25
+"Sim. BC-FE, AR(1) shocks",country bootstrap,serial,0.02,1.0,0.0,0.0,0.03179251832978989,4,0.0
+Transformed ML,country bootstrap,serial,0.02,0.0,1.0,0.0,0.015389714303563463,4,0.0
+Difference GMM,one-step robust SE,serial,0.02,0.5,0.5,0.0,0.07529134006267416,4,0.25
+Difference GMM,"two-step, naive SE",serial,0.02,0.75,0.25,0.0,0.0743668780578576,4,0.21650635094610965
+Difference GMM,"two-step, Windmeijer SE",serial,0.02,0.75,0.25,0.0,0.07481702724443973,4,0.21650635094610965
+System GMM,one-step robust SE,serial,0.02,0.0,1.0,0.0,0.028966458828249893,4,0.0
+System GMM,"two-step, naive SE",serial,0.02,0.0,1.0,0.0,0.025214536487295873,4,0.0
+System GMM,"two-step, Windmeijer SE",serial,0.02,0.0,1.0,0.0,0.028301271616013396,4,0.0
+Pooled OLS,country bootstrap,transit,0.02,0.0,1.0,0.0,0.005206549438909832,4,0.0
+Within FE,country bootstrap,transit,0.02,0.0,0.0,1.0,0.017048295208560188,4,0.0
+FE + analytic HK correction,country bootstrap,transit,0.02,0.25,0.0,0.75,0.015265872805659473,4,0.21650635094610965
+Half-panel jackknife,country bootstrap,transit,0.02,1.0,0.0,0.0,0.02213078888460688,4,0.0
+Simulation bias-corrected FE,country bootstrap,transit,0.02,1.0,0.0,0.0,0.0262817678329782,4,0.0
+"Sim. BC-FE, AR(1) shocks",country bootstrap,transit,0.02,1.0,0.0,0.0,0.02791786960273513,4,0.0
+Transformed ML,country bootstrap,transit,0.02,1.0,0.0,0.0,0.034164657065828004,4,0.0
+Difference GMM,one-step robust SE,transit,0.02,0.75,0.0,0.25,0.125164770538968,4,0.21650635094610965
+Difference GMM,"two-step, naive SE",transit,0.02,0.75,0.0,0.25,0.12274985237925409,4,0.21650635094610965
+Difference GMM,"two-step, Windmeijer SE",transit,0.02,0.75,0.0,0.25,0.15087886224143568,4,0.21650635094610965
+System GMM,one-step robust SE,transit,0.02,0.5,0.5,0.0,0.025576998164852604,4,0.25
+System GMM,"two-step, naive SE",transit,0.02,0.5,0.5,0.0,0.021681867885692173,4,0.25
+System GMM,"two-step, Windmeijer SE",transit,0.02,0.5,0.5,0.0,0.022331153929163277,4,0.25

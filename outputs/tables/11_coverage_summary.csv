@@ -1,0 +1,14 @@
+,baseline λ=1%,baseline λ=2%,baseline λ=4%,serial λ=2%,transit λ=2%
+Pooled OLS,0.0,0.0,0.0,0.0,0.0
+Within FE,0.0,0.0,0.0,0.0,0.0
+FE + analytic HK correction,0.0,0.0,100.0,0.0,25.0
+Half-panel jackknife,50.0,50.0,75.0,100.0,100.0
+Simulation bias-corrected FE,75.0,50.0,100.0,50.0,100.0
+"Sim. BC-FE, AR(1) shocks",75.0,50.0,100.0,100.0,100.0
+Transformed ML,75.0,50.0,100.0,0.0,100.0
+"Difference GMM, one-step robust SE",100.0,100.0,100.0,50.0,75.0
+"Difference GMM, two-step, naive SE",100.0,100.0,100.0,75.0,75.0
+"Difference GMM, two-step, Windmeijer SE",100.0,100.0,100.0,75.0,75.0
+"System GMM, one-step robust SE",75.0,75.0,100.0,0.0,50.0
+"System GMM, two-step, naive SE",75.0,75.0,100.0,0.0,50.0
+"System GMM, two-step, Windmeijer SE",75.0,75.0,100.0,0.0,50.0
