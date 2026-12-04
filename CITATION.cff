@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Growth & Convergence Empirics: Open-Data Replications for Graduate Growth Courses"
+type: software
+authors:
+  - family-names: Imparo
+    given-names: Joe
+repository-code: "https://github.com/imparoj/growth-convergence-empirics"
+abstract: >-
+  Reproducible replications of the empirical growth literature (Solow, Mankiw-Romer-Weil, Barro,
+  development accounting, dynamic-panel GMM, Quah distribution dynamics, BACE) on Penn World Table 10.0
+  and World Bank WDI data, with Monte Carlo diagnostics and bias-corrected dynamic-panel estimators.
+keywords:
+  - economic growth
+  - convergence
+  - Solow model
+  - dynamic panel
+  - GMM
+  - Penn World Table
+  - replication
+references:
+  - type: article
+    authors:
+      - family-names: Feenstra
+        given-names: Robert C.
+      - family-names: Inklaar
+        given-names: Robert
+      - family-names: Timmer
+        given-names: Marcel P.
+    title: "The Next Generation of the Penn World Table"
+    journal: "American Economic Review"
+    volume: 105
+    issue: 10
+    year: 2015
